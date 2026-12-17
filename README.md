@@ -55,6 +55,9 @@ Performed statistical analysis to evaluate campaign effectiveness.
 
 Created a one-page dashboard to present the campaign performance and key business findings.
 
+
+![Email Marketing Dashboard](Dashboard_Screenshot/EmailMarketing_dashboard.png)
+
 **Key Performance Indicators:**
 - Total Customers
 - Total Visits
