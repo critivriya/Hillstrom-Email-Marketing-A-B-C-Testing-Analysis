@@ -56,7 +56,7 @@ Performed statistical analysis to evaluate campaign effectiveness.
 Created a one-page dashboard to present the campaign performance and key business findings.
 
 
-![Email Marketing Dashboard](Dashboard_Screenshot/EmailMarketing_dashboard.png)
+![Email Marketing Dashboard](https://github.com/critivriya/Hillstrom-Email-Marketing-A-B-C-Testing-Analysis/blob/main/EmailMarketing_dashboard.png)
 
 **Key Performance Indicators:**
 - Total Customers
